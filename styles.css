@@ -81,6 +81,12 @@ footer {
 
 /* Div styles */
 
+.homebutton a {
+    display: inline-block;
+    text-align: left; 
+    text-decoration: none;
+}
+
 div.game { /* will use this to make standalone game summary boxes */
   background-color: white;
   color: black;
