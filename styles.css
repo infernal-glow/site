@@ -1,19 +1,35 @@
 /* basics */
 
-/*palette*/
-/*
-primary: rgb(237, 233, 230)
-secondary: rgb(201, 153, 107)
-accent 1: rgb(92, 79, 74)
-accent 2: rgb(92, 118, 109)
-*/
-body {background-color: rgb(19, 82, 71);}
-h1   {color: blanchedalmond;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;}
-h2   {color: blanchedalmond;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;}
-p    {color: rgb(28, 22, 19);
-        font-family: 'Courier New', Courier, monospace;}
+body {background-color: blanchedalmond;}
+h1 {
+    color: rgb(19, 82, 71);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 3em;
+}
+h2 {
+    color: rgb(19, 82, 71);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5em;
+}
+h3 {
+    color: rgb(19, 82, 71);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.0em;
+}
+p  {
+    color: rgb(28, 22, 19);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: .875em;
+}
+/* 
+ul li {
+  display: block;
+  color: rgb(19,82,71);
+  padding: 20px 30px;
+  font-size: 1.5em;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: none;
+} */
 
 /*horizontal menu */
 ul {
@@ -24,47 +40,40 @@ ul {
   display: flex;
 }
 
+
 ul li a {
   display: block;
   color: white;
   padding: 14px 16px;
+  font-size: 1.0em;
   font-family: 'Courier New', Courier, monospace;
   text-decoration: none;
 }
 
 ul li a:hover {
-  background-color: rgb(19, 82, 71);
+  background-color: rgb(10, 54, 46);
+  transition-duration: 0.25s;
 }
 
 /* header */
 header {
-  background-color: #66666600;
-  padding: 20px;
+  background-color: rgb(19, 82, 71);
+  padding: 2px;
   text-align: center;
-  color: white;
+  color: blanchedalmond;
+  align-items:center; 
+  justify-content: space-between;
 }
 
 /* Container for flexboxes */
 section {
   display: flex;
-}
-
-/* navigation menu */
-nav {
-  flex: 1;
-  background-color: rgb(30, 102, 90);
-  padding: 15px;
-}
-
-/* Style list inside nav menu */
-nav ul {
-  list-style-type: none;
-  padding: 0;
+  padding: 10px;
 }
 
 /* Style the footer */
 footer {
-  background-color: blanchedalmond;
+  background-color: burlywood;
   padding: 10px;
   text-align: center;
   color: rgb(28, 22, 19);
@@ -80,29 +89,49 @@ div.game { /* will use this to make standalone game summary boxes */
   box-shadow: 10px 10px 5px;
 }
 
+/*'polaroid' with image and text*/
 div.card {
-  background-color: white; 
-  width: 400px;
+  background-color: rgb(252, 251, 243); 
+  width: 250px;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-  text-align: center;
 }
 
-div.imglabel {
+.card:hover {
+  transform: scale(1.08);
+  transition-duration: 0.2s;
+}
+
+/*box for the text*/
+div.cardlabel {
   background-color:white;
-  padding: 10px;
-}
-
-.container {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  background-color: hotpink;
-  padding: 10px;
-}
-
-.container div {
-  border: 1px solid lightgray;
-  padding: 10px;
-  font-size: 30px;
+  padding: 5px;
   text-align: center;
-  align-content: center;
+}
+
+.sample {
+  background-color: rgb(252, 251, 243); 
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  flex: 1;
+}
+/*holds all the cards*/
+.container {
+  display: flex;
+  vertical-align: top;
+  background-color: blanchedalmond;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/*individual cells*/
+.container div {
+  padding: 10px;
+  vertical-align: top;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
