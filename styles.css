@@ -1,6 +1,8 @@
 /* basics */
 
-body {background-color: blanchedalmond;}
+body {
+  background-image: linear-gradient(to bottom, burlywood, blanchedalmond);
+}
 h1 {
     color: rgb(19, 82, 71);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -19,7 +21,7 @@ h3 {
 p  {
     color: rgb(28, 22, 19);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: .875em;
+    font-size: 1.0em;
 }
 /* 
 ul li {
@@ -139,5 +141,12 @@ div.cardlabel {
 .center {
   display: flex;
   justify-content: center;
+  align-items: center;
+}
+
+div.blocktext {
+  width: 450px;
+  text-align: left;
+  vertical-align: top;
   align-items: center;
 }
